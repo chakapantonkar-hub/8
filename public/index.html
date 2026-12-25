@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ป๊อกเด้ง</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main id="lobby">
+    <div class="box">
+      <h1>ป๊อกเด้ง</h1>
+      <p class="sub">เล่นกับเพื่อนได้สูงสุด 8 คน · ชิปสมมติ ไม่มีเงินจริง</p>
+      <label for="name">ชื่อของคุณ</label>
+      <input id="name" maxlength="16" autocomplete="nickname">
+      <button id="create" class="primary">สร้างห้องใหม่</button>
+      <div class="or">หรือเข้าห้องของเพื่อน</div>
+      <div class="row">
+        <input id="code" maxlength="5" placeholder="รหัสห้อง" autocapitalize="characters" autocomplete="off">
+        <button id="join">เข้าห้อง</button>
+      </div>
+    </div>
+  </main>
+
+  <main id="table" hidden>
+    <header>
+      <div>ห้อง <b id="roomCode"></b> <span id="count"></span></div>
+      <div class="row">
+        <button id="share">คัดลอกลิงก์ชวน</button>
+        <button id="leave">ออก</button>
+      </div>
+    </header>
+    <section id="dealerSeat"></section>
+    <div id="status" aria-live="polite"></div>
+    <section id="seats"></section>
+    <details>
+      <summary>ประวัติ</summary>
+      <ul id="log"></ul>
+    </details>
+    <footer>
+      <div id="mine"></div>
+      <div id="actions"></div>
+    </footer>
+  </main>
+
+  <div id="toast" role="alert" hidden></div>
+  <script src="/app.js"></script>
+</body>
+</html>
